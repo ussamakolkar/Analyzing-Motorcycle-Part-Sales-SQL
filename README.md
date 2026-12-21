@@ -92,9 +92,6 @@ ORDER BY product_line, month, net_revenue DESC;
 | Engine | August | North | 2324.19 |
 | Engine | July | Central | 1827.03 |
 
-<details>
-<summary><b>Show more</b></summary>
-
 | product_line | month | warehouse | net_revenue |
 |---|---|---|---:|
 | Engine | July | North | 1007.14 |
@@ -108,9 +105,6 @@ ORDER BY product_line, month, net_revenue DESC;
 | Frame & body | June | North | 4910.12 |
 | Frame & body | June | West | 2779.74 |
 
-<details>
-<summary><b>Show more</b></summary>
-
 | product_line | month | warehouse | net_revenue |
 |---|---|---|---:|
 | Miscellaneous | August | North | 1841.4 |
@@ -123,9 +117,6 @@ ORDER BY product_line, month, net_revenue DESC;
 | Miscellaneous | June | Central | 1878.07 |
 | Miscellaneous | June | North | 513.99 |
 | Suspension & traction | August | Central | 5416.7 |
-
-<details>
-<summary><b>Show more</b></summary>
 
 | product_line | month | warehouse | net_revenue |
 |---|---|---|---:|
