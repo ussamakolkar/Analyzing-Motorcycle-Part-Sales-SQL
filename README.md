@@ -1,3 +1,5 @@
+![Motorcycle Parts Sales Analysis banner](banner.png)
+
 # Motorcycle Parts Sales Analysis
 
 SQL analysis of sales data from a company that sells motorcycle parts.
