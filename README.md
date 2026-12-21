@@ -189,12 +189,6 @@ ORDER BY warehouse, month, rank;
 | June | Central | Credit card | 18888.12 | 2 |
 | June | Central | Cash | 1784.08 | 3 |
 | August | North | Transfer | 23480.13 | 1 |
-
-<details>
-<summary><b>Show more</b></summary>
-
-| month | warehouse | payment | net_revenue | rank |
-|---|---|---|---:|---:|
 | August | North | Credit card | 11084.88 | 2 |
 | August | North | Cash | 3194.73 | 3 |
 | July | North | Transfer | 17585.25 | 1 |
@@ -205,12 +199,6 @@ ORDER BY warehouse, month, rank;
 | June | North | Cash | 3135.73 | 3 |
 | August | West | Transfer | 6466.42 | 1 |
 | August | West | Credit card | 5744.19 | 2 |
-
-<details>
-<summary><b>Show more</b></summary>
-
-| month | warehouse | payment | net_revenue | rank |
-|---|---|---|---:|---:|
 | August | West | Cash | 686.78 | 3 |
 | July | West | Transfer | 7606.51 | 1 |
 | July | West | Credit card | 7119.2 | 2 |
