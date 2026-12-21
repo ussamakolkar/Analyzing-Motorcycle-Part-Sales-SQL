@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Motorcycle Parts Sales Analysis banner" width="500">
+  <img src="banner.png" alt="Motorcycle Parts Sales Analysis banner" width="400">
 </p>
 
 # Motorcycle Parts Sales Analysis
