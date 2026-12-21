@@ -1,4 +1,6 @@
-![Motorcycle Parts Sales Analysis banner](banner.png)
+<p align="center">
+  <img src="banner.png" alt="Motorcycle Parts Sales Analysis banner" width="600">
+</p>
 
 # Motorcycle Parts Sales Analysis
 
