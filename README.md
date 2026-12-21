@@ -104,9 +104,6 @@ ORDER BY product_line, month, net_revenue DESC;
 | Frame & body | June | Central | 5111.34 |
 | Frame & body | June | North | 4910.12 |
 | Frame & body | June | West | 2779.74 |
-
-| product_line | month | warehouse | net_revenue |
-|---|---|---|---:|
 | Miscellaneous | August | North | 1841.4 |
 | Miscellaneous | August | Central | 1739.76 |
 | Miscellaneous | August | West | 813.43 |
@@ -117,9 +114,6 @@ ORDER BY product_line, month, net_revenue DESC;
 | Miscellaneous | June | Central | 1878.07 |
 | Miscellaneous | June | North | 513.99 |
 | Suspension & traction | August | Central | 5416.7 |
-
-| product_line | month | warehouse | net_revenue |
-|---|---|---|---:|
 | Suspension & traction | August | North | 4923.69 |
 | Suspension & traction | August | West | 1080.79 |
 | Suspension & traction | July | Central | 6456.72 |
