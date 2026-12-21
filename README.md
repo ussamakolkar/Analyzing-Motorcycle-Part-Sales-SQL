@@ -91,9 +91,6 @@ ORDER BY product_line, month, net_revenue DESC;
 | Engine | August | Central | 9528.71 |
 | Engine | August | North | 2324.19 |
 | Engine | July | Central | 1827.03 |
-
-| product_line | month | warehouse | net_revenue |
-|---|---|---|---:|
 | Engine | July | North | 1007.14 |
 | Engine | June | Central | 6548.85 |
 | Frame & body | August | Central | 8657.99 |
